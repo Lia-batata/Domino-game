@@ -2,10 +2,9 @@
 
 [ext_resource type="Script" uid="uid://cp2521rkb42hy" path="res://scripts/PlayerController.cs" id="1_p2ku2"]
 [ext_resource type="ArrayMesh" uid="uid://brk08gy60iah5" path="res://assets/Untitled.obj" id="2_yk7fa"]
-[ext_resource type="Texture2D" uid="uid://b8vutk7g55xn2" path="res://assets/MesaDominóUVtexturizada.png" id="3_tj2k1"]
+[ext_resource type="Texture2D" uid="uid://b8vutk7g55xn2" path="res://assets/MesaDominoUVtexturizada.png" id="3_tj2k1"]
 [ext_resource type="Script" uid="uid://wskv7e8sbsce" path="res://scripts/PauseMenuController.cs" id="4_ggw5e"]
 [ext_resource type="Script" uid="uid://ft8klt1tkwq0" path="res://scripts/MenuQuitButton.cs" id="5_du1ik"]
-[ext_resource type="PackedScene" uid="uid://sisqsp45jnw0" path="res://scenes/welcome_screen.tscn" id="5_yk7fa"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_duv0q"]
 
@@ -79,7 +78,6 @@ surface_material_override/4 = SubResource("StandardMaterial3D_8h6qy")
 
 [node name="PauseMenu" type="CanvasLayer" parent="." unique_id=616141400 node_paths=PackedStringArray("resumeButton", "settingsButton", "mainMenuButton", "quitButton")]
 script = ExtResource("4_ggw5e")
-mainMenuScene = ExtResource("5_yk7fa")
 resumeButton = NodePath("MenuTab/Menu/Continue")
 settingsButton = NodePath("MenuTab/Menu/Settings")
 mainMenuButton = NodePath("MenuTab/Menu/Main Menu")

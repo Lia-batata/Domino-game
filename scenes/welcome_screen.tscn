@@ -3,10 +3,10 @@
 [ext_resource type="ArrayMesh" uid="uid://brk08gy60iah5" path="res://assets/Untitled.obj" id="1_0pr2k"]
 [ext_resource type="Script" uid="uid://bwgaohoovapbx" path="res://scripts/WelcomeMenu.cs" id="1_d7nl7"]
 [ext_resource type="Script" uid="uid://b146sret870mk" path="res://scripts/MenuTab.cs" id="1_riyu0"]
-[ext_resource type="Texture2D" uid="uid://b8vutk7g55xn2" path="res://assets/MesaDominóUVtexturizada.png" id="2_8jkbe"]
+[ext_resource type="Texture2D" uid="uid://b8vutk7g55xn2" path="res://assets/MesaDominoUVtexturizada.png" id="2_8jkbe"]
 [ext_resource type="Script" uid="uid://cyfk4oau05qx4" path="res://scripts/MenuPlayButton.cs" id="3_nkv3e"]
-[ext_resource type="PackedScene" uid="uid://csw2ywneetk0d" path="res://scenes/scene_0.tscn" id="4_nkv3e"]
 [ext_resource type="Script" uid="uid://ft8klt1tkwq0" path="res://scripts/MenuQuitButton.cs" id="5_p6un7"]
+[ext_resource type="PackedScene" uid="uid://csw2ywneetk0d" path="res://scenes/scene_0.tscn" id="6_0pr2k"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qqi17"]
 albedo_texture = ExtResource("2_8jkbe")
@@ -64,6 +64,10 @@ script = ExtResource("1_d7nl7")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = -99.0
+offset_top = -239.0
+offset_right = -99.0
+offset_bottom = -239.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("GradientTexture2D_s1fef")
@@ -91,7 +95,7 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 50
 text = "Play"
 script = ExtResource("3_nkv3e")
-SceneToSwitchTo = ExtResource("4_nkv3e")
+SceneToSwitchTo = ExtResource("6_0pr2k")
 
 [node name="Settings" type="Button" parent="MainMenu/MenuTab/Menu" unique_id=702642816]
 layout_mode = 2
